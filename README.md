@@ -30,22 +30,6 @@ This repository contains a **Karabiner-Elements configuration** (JSON file) that
 3. Open **Karabiner-Elements**.
 4. Go to the **Complex Modifications** tab → click **Add your own rule** → paste the content of your clipboard (Ctrl + V)
 
----
-
-## 🔧 Additional Simple Modifications
-
-To complete the layout, add the following **Simple Modifications** manually in Karabiner:
-
-| From | To             |
-| ---- | -------------- |
-| `a`  | `q`            |
-| `q`  | `a`            |
-| `w`  | `z`            |
-| `z`  | `w`            |
-| `fn` | `left_command` |
-
----
-
 ## 🗝️ Notes
 
 * This setup is intended for users who have a **Dutch QWERTY physical keyboard** but prefer to type using a **French AZERTY layout**.

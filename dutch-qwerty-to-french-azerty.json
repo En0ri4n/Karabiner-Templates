@@ -2,6 +2,51 @@
     "description": "Dutch QWERTY layout to french AZERTY layout",
     "manipulators": [
         {
+            "from": { 
+                "key_code": "a" 
+            },
+            "to": [{ 
+                "key_code": "q" 
+            }],
+        "type": "basic"
+        },
+        {
+            "from": { 
+                "key_code": "q" 
+            },
+            "to": [{ 
+                "key_code": "a" 
+        }],
+            "type": "basic"
+        },
+        {
+            "from": { 
+                "key_code": "w" 
+            },
+            "to": [{ 
+                "key_code": "z" 
+            }],
+            "type": "basic"
+        },
+        {
+            "from": { 
+                "key_code": "z" 
+            },
+            "to": [{ 
+                "key_code": "w" 
+            }],
+            "type": "basic"
+        },
+        {
+            "from": { 
+                "key_code": "fn"
+            },
+            "to": [{ 
+                "key_code": "left_command" 
+            }],
+            "type": "basic"
+        },
+        {
             "from": {
                 "key_code": "delete_or_backspace",
                 "modifiers": { "mandatory": ["left_command"] }
