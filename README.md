@@ -25,7 +25,7 @@ This repository contains a **Karabiner-Elements configuration** (JSON file) that
 4. Go to the **Complex Modifications** tab → click **Add predefined ule** → enable the “Dutch QWERTY → French AZERTY” rule.
 
 ### Copy-and-paste
-1. Go to the raw version of the file ([here](https://raw.githubusercontent.com/En0ri4n/Karabiner-Templates/refs/heads/main/dutch-qwerty-to-french-azerty.json)).
+1. Go to the raw version of the file ([here](https://raw.githubusercontent.com/En0ri4n/Karabiner-Dutch-QWERTY-To-French-AZERTY/refs/heads/main/dutch-qwerty-to-french-azerty.json)).
 2. Copy the content (Ctrl + A and Ctrl + C).
 3. Open **Karabiner-Elements**.
 4. Go to the **Complex Modifications** tab → click **Add your own rule** → paste the content of your clipboard (Ctrl + V)
